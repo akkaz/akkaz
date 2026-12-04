@@ -25,9 +25,9 @@
 </div>
 
 <!-- DAILY:START -->
-> `Added: archivio e tassonomie a un gestionale · Changed: commit alle 10:20, di giorno, come la gente sana`
+> _Chi filtra cinque fogli Excel all’ora di pranzo finirà per pranzare dentro una cella._
 >
-> <sub>— **Claudio Opuscoli V** · 03/12/2026, 07:06</sub>
+> <sub>— **Claudio Opuscoli V** · 04/12/2026, 07:06</sub>
 <!-- DAILY:END -->
 
 ---
