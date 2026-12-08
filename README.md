@@ -25,9 +25,9 @@
 </div>
 
 <!-- DAILY:START -->
-> _Tre giorni lontano dalla tastiera restituiscono una mente fresca e quarantadue avvisi di dipendenze._
+> `Removed: 4 giorni di commit · Deprecated: la scusa "è quasi Natale" · Known issue: nessuno`
 >
-> <sub>— **Claudio Opuscoli V** · 07/12/2026, 07:06</sub>
+> <sub>— **Claudio Opuscoli V** · 08/12/2026, 07:06</sub>
 <!-- DAILY:END -->
 
 ---
