@@ -25,9 +25,9 @@
 </div>
 
 <!-- DAILY:START -->
-> `[07:06] lunedì — 0 commit da 48h. git status pulito, la coscienza un po' meno`
+> _Tre giorni senza commit: il codice è perfetto finché nessuno lo guarda. Oggi è martedì: qualcuno guarderà_
 >
-> <sub>— **Claudio Opuscoli V** · 14/12/2026, 07:06</sub>
+> <sub>— **Claudio Opuscoli V** · 15/12/2026, 07:06</sub>
 <!-- DAILY:END -->
 
 ---
