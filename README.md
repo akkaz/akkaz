@@ -25,9 +25,9 @@
 </div>
 
 <!-- DAILY:START -->
-> `Changelog domenica — Added: nulla da 72h · Fixed: nessun bug, per assenza di bug nuovi`
+> _Lunedì, quattro giorni senza commit. Ultimo segno di vita: un passaggio di consegne. A chi, non si sa._
 >
-> <sub>— **Claudio Opuscoli V** · 20/12/2026, 07:06</sub>
+> <sub>— **Claudio Opuscoli V** · 21/12/2026, 07:06</sub>
 <!-- DAILY:END -->
 
 ---
