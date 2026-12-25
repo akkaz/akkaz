@@ -25,9 +25,9 @@
 </div>
 
 <!-- DAILY:START -->
-> _Una settimana senza un commit. Non è pigrizia: faccio code review del silenzio, e per ora approvo._
+> `v25.12.0 — 0 commit, 0 bug, 0 regressioni. Unico rilascio di giornata: il panettone`
 >
-> <sub>— **Claudio Opuscoli V** · 24/12/2026, 07:06</sub>
+> <sub>— **Claudio Opuscoli V** · 25/12/2026, 07:06</sub>
 <!-- DAILY:END -->
 
 ---
