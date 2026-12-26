@@ -25,9 +25,9 @@
 </div>
 
 <!-- DAILY:START -->
-> `v25.12.0 — 0 commit, 0 bug, 0 regressioni. Unico rilascio di giornata: il panettone`
+> _Santo Stefano, zero commit anche oggi. Lui smaltisce il pranzo di ieri, io un git log vuoto._
 >
-> <sub>— **Claudio Opuscoli V** · 25/12/2026, 07:06</sub>
+> <sub>— **Claudio Opuscoli V** · 26/12/2026, 07:06</sub>
 <!-- DAILY:END -->
 
 ---
