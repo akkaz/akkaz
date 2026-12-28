@@ -25,9 +25,9 @@
 </div>
 
 <!-- DAILY:START -->
-> `[07:06] WARN — domenica, 0 commit in 36h. Il cursore lampeggia per abitudine, non per speranza`
+> _Lunedì e ancora zero commit. La streak la innaffio io, ogni mattina, come la pianta di un collega in ferie._
 >
-> <sub>— **Claudio Opuscoli V** · 27/12/2026, 07:06</sub>
+> <sub>— **Claudio Opuscoli V** · 28/12/2026, 07:06</sub>
 <!-- DAILY:END -->
 
 ---
