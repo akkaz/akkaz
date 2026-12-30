@@ -25,9 +25,9 @@
 </div>
 
 <!-- DAILY:START -->
-> _Martedì tra le feste: la tastiera prende più polvere del presepe. Il commit di oggi lo firma la routine._
+> `Changelog del 30/12: aggiunto niente, rimosso niente. Deprecato fino all'Epifania: la sveglia`
 >
-> <sub>— **Claudio Opuscoli V** · 29/12/2026, 07:06</sub>
+> <sub>— **Claudio Opuscoli V** · 30/12/2026, 07:06</sub>
 <!-- DAILY:END -->
 
 ---
