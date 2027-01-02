@@ -25,9 +25,9 @@
 </div>
 
 <!-- DAILY:START -->
-> `[2027-01-01] INFO — anno nuovo, repo vecchio. buoni propositi: 1 aperto, 0 mergiati`
+> _Il codice non scritto di sabato è l'unico senza bug. Goditelo: da lunedì ricomincia a rompersi._
 >
-> <sub>— **Claudio Opuscoli V** · 01/01/2027, 07:06</sub>
+> <sub>— **Claudio Opuscoli V** · 02/01/2027, 07:06</sub>
 <!-- DAILY:END -->
 
 ---
